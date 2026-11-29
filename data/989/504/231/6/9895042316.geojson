@@ -9,6 +9,19 @@
     "geom:bbox":"-8.20762,13.38647,-8.20762,13.38647",
     "geom:latitude":13.38647,
     "geom:longitude":-8.20762,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"8261491",
+    "gn:asciiname":"Yeguetere Dialan",
+    "gn:country_code":"ML",
+    "gn:dem":354,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13653697,
+    "gn:latitude":13.38647,
+    "gn:longitude":-8.20762,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Y\u00e9gu\u00e9t\u00e9r\u00e9 Dialan",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562849 (Kolokani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13653697: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13653697"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042316,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Y\u00e9gu\u00e9t\u00e9r\u00e9 Dialan",
     "wof:parent_id":1108562849,
     "wof:placetype":"locality",

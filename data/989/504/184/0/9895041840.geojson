@@ -9,6 +9,19 @@
     "geom:bbox":"-5.94515,14.33263,-5.94515,14.33263",
     "geom:latitude":14.33263,
     "geom:longitude":-5.94515,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"Werekela",
+    "gn:country_code":"ML",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA3",
+    "gn:geonameid":12225168,
+    "gn:latitude":14.33263,
+    "gn:longitude":-5.94515,
+    "gn:modification_date":"2021-03-25",
+    "gn:name":"Werekela",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225168"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041840,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Werekela",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

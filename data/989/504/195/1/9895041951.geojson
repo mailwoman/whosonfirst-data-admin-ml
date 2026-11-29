@@ -9,6 +9,19 @@
     "geom:bbox":"0.3916,15.1493,0.3916,15.1493",
     "geom:latitude":15.1493,
     "geom:longitude":0.3916,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"8631538",
+    "gn:asciiname":"Tadjalalt",
+    "gn:country_code":"ML",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12421015,
+    "gn:latitude":15.1493,
+    "gn:longitude":0.3916,
+    "gn:modification_date":"2022-02-13",
+    "gn:name":"Tadjalalt",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890418903 (Ansongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12421015: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12421015"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041951,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tadjalalt",
     "wof:parent_id":890418903,
     "wof:placetype":"locality",

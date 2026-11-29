@@ -9,6 +9,19 @@
     "geom:bbox":"-11.66308,13.62959,-11.66308,13.62959",
     "geom:latitude":13.62959,
     "geom:longitude":-11.66308,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"7701481",
+    "gn:asciiname":"Saboussireding",
+    "gn:country_code":"ML",
+    "gn:dem":129,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315193,
+    "gn:latitude":13.62959,
+    "gn:longitude":-11.66308,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Saboussir\u00e9ding",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171549 (Kayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315193: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315193"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042116,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Saboussir\u00e9ding",
     "wof:parent_id":421171549,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.99245,13.34768,-6.99245,13.34768",
     "geom:latitude":13.34768,
     "geom:longitude":-6.99245,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7701503",
+    "gn:asciiname":"Bakaribougou",
+    "gn:country_code":"ML",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217235,
+    "gn:latitude":13.34768,
+    "gn:longitude":-6.99245,
+    "gn:modification_date":"2021-02-26",
+    "gn:name":"Bakaribougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562839 (Koulikoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217235: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217235"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041738,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bakaribougou",
     "wof:parent_id":1108562839,
     "wof:placetype":"locality",

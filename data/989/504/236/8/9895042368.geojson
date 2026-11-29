@@ -9,6 +9,19 @@
     "geom:bbox":"-5.48774,12.94261,-5.48774,12.94261",
     "geom:latitude":12.94261,
     "geom:longitude":-5.48774,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701496",
+    "gn:asciiname":"Bougoufieba",
+    "gn:country_code":"ML",
+    "gn:dem":293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656875,
+    "gn:latitude":12.94261,
+    "gn:longitude":-5.48774,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Bougoufi\u00e8ba",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562835 (Bla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656875: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656875"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042368,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bougoufi\u00e8ba",
     "wof:parent_id":1108562835,
     "wof:placetype":"locality",

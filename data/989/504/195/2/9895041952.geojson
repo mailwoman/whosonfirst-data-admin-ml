@@ -9,6 +9,19 @@
     "geom:bbox":"-2.59,17.67,-2.59,17.67",
     "geom:latitude":17.67,
     "geom:longitude":-2.59,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"7701470",
+    "gn:asciiname":"Al Amal",
+    "gn:country_code":"ML",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12440534,
+    "gn:latitude":17.67,
+    "gn:longitude":-2.59,
+    "gn:modification_date":"2022-03-11",
+    "gn:name":"Al Amal",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562891 (Tombouctou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12440534: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12440534"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041952,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Al Amal",
     "wof:parent_id":1108562891,
     "wof:placetype":"locality",

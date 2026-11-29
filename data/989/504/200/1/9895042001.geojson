@@ -9,6 +9,19 @@
     "geom:bbox":"-3.65992,14.37689,-3.65992,14.37689",
     "geom:latitude":14.37689,
     "geom:longitude":-3.65992,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299591",
+    "gn:asciiname":"Tabagolo",
+    "gn:country_code":"ML",
+    "gn:dem":386,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514690,
+    "gn:latitude":14.37689,
+    "gn:longitude":-3.65992,
+    "gn:modification_date":"2023-03-04",
+    "gn:name":"Tabagolo",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171975 (Bandiagara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514690: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514690"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042001,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tabagolo",
     "wof:parent_id":421171975,
     "wof:placetype":"locality",

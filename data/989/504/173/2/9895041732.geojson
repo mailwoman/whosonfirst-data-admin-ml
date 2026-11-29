@@ -9,6 +9,19 @@
     "geom:bbox":"-7.17135,13.18513,-7.17135,13.18513",
     "geom:latitude":13.18513,
     "geom:longitude":-7.17135,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7701503",
+    "gn:asciiname":"Mamoutoubougou",
+    "gn:country_code":"ML",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217146,
+    "gn:latitude":13.18513,
+    "gn:longitude":-7.17135,
+    "gn:modification_date":"2021-02-24",
+    "gn:name":"Mamoutoubougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562839 (Koulikoro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217146: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217146"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041732,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Mamoutoubougou",
     "wof:parent_id":1108562839,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.72672,12.04952,-5.72672,12.04952",
     "geom:latitude":12.04952,
     "geom:longitude":-5.72672,
+    "gn:admin1_code":"06",
+    "gn:admin2_code":"7729902",
+    "gn:asciiname":"Koumou",
+    "gn:country_code":"ML",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13657665,
+    "gn:latitude":12.04952,
+    "gn:longitude":-5.72672,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Koumou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562825 (Sikasso), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13657665: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13657665"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042375,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Koumou",
     "wof:parent_id":1108562825,
     "wof:placetype":"locality",

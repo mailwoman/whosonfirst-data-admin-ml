@@ -9,6 +9,19 @@
     "geom:bbox":"-4.0797,15.1845,-4.0797,15.1845",
     "geom:latitude":15.1845,
     "geom:longitude":-4.0797,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299587",
+    "gn:asciiname":"Koffel",
+    "gn:country_code":"ML",
+    "gn:dem":263,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12156317,
+    "gn:latitude":15.1845,
+    "gn:longitude":-4.0797,
+    "gn:modification_date":"2020-04-16",
+    "gn:name":"Koffel",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562871 (Youwarou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12156317: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12156317"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041539,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Koffel",
     "wof:parent_id":1108562871,
     "wof:placetype":"locality",

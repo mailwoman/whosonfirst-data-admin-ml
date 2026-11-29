@@ -9,6 +9,19 @@
     "geom:bbox":"-1.6887,15.232,-1.6887,15.232",
     "geom:latitude":15.232,
     "geom:longitude":-1.6887,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7670549",
+    "gn:asciiname":"Outougou",
+    "gn:country_code":"ML",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12493613,
+    "gn:latitude":15.232,
+    "gn:longitude":-1.6887,
+    "gn:modification_date":"2022-08-31",
+    "gn:name":"Outougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421199983 (Douentza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12493613: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12493613"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041971,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Outougou",
     "wof:parent_id":421199983,
     "wof:placetype":"locality",

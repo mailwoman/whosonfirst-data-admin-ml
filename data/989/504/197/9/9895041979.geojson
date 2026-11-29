@@ -9,6 +9,19 @@
     "geom:bbox":"1.8002,20.25999,1.8002,20.25999",
     "geom:latitude":20.25999,
     "geom:longitude":1.8002,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"8631541",
+    "gn:asciiname":"Talhandak",
+    "gn:country_code":"ML",
+    "gn:dem":656,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495524,
+    "gn:latitude":20.25999,
+    "gn:longitude":1.8002,
+    "gn:modification_date":"2022-10-30",
+    "gn:name":"Talhandak",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562885 (Abeibara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495524: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495524"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041979,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Talhandak",
     "wof:parent_id":1108562885,
     "wof:placetype":"locality",

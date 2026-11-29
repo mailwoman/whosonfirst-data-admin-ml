@@ -9,6 +9,19 @@
     "geom:bbox":"-3.64437,13.47761,-3.64437,13.47761",
     "geom:latitude":13.47761,
     "geom:longitude":-3.64437,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701493",
+    "gn:asciiname":"Nafana",
+    "gn:country_code":"ML",
+    "gn:dem":255,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12200323,
+    "gn:latitude":13.47761,
+    "gn:longitude":-3.64437,
+    "gn:modification_date":"2020-12-08",
+    "gn:name":"Nafana",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562845 (Bankass), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12200323: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12200323"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041590,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Nafana",
     "wof:parent_id":1108562845,
     "wof:placetype":"locality",

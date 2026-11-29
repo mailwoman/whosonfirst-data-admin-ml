@@ -9,6 +9,19 @@
     "geom:bbox":"-0.31631,16.01983,-0.31631,16.01983",
     "geom:latitude":16.01983,
     "geom:longitude":-0.31631,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7670553",
+    "gn:asciiname":"Tidjalalene",
+    "gn:country_code":"ML",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12237931,
+    "gn:latitude":16.01983,
+    "gn:longitude":-0.31631,
+    "gn:modification_date":"2021-05-22",
+    "gn:name":"Tidjalalene",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890418899 (Gao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12237931: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12237931"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041938,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tidjalalene",
     "wof:parent_id":890418899,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-3.35246,13.7453,-3.35246,13.7453",
     "geom:latitude":13.7453,
     "geom:longitude":-3.35246,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701493",
+    "gn:asciiname":"Libe-Habbe",
+    "gn:country_code":"ML",
+    "gn:dem":259,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11962473,
+    "gn:latitude":13.7453,
+    "gn:longitude":-3.35246,
+    "gn:modification_date":"2021-04-17",
+    "gn:name":"Lib\u00e9-Habbe",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562845 (Bankass), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11962473: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11962473"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041535,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Lib\u00e9-Habbe",
     "wof:parent_id":1108562845,
     "wof:placetype":"locality",

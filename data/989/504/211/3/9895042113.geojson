@@ -9,6 +9,19 @@
     "geom:bbox":"-11.74273,13.5942,-11.74273,13.5942",
     "geom:latitude":13.5942,
     "geom:longitude":-11.74273,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"7701481",
+    "gn:asciiname":"Sendendi",
+    "gn:country_code":"ML",
+    "gn:dem":103,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315190,
+    "gn:latitude":13.5942,
+    "gn:longitude":-11.74273,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Sendendi",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171549 (Kayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315190: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315190"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042113,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Sendendi",
     "wof:parent_id":421171549,
     "wof:placetype":"locality",

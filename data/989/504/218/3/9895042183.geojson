@@ -9,6 +9,19 @@
     "geom:bbox":"-10.63151,13.36377,-10.63151,13.36377",
     "geom:latitude":13.36377,
     "geom:longitude":-10.63151,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8334585",
+    "gn:asciiname":"Ganfan",
+    "gn:country_code":"ML",
+    "gn:dem":204,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628784,
+    "gn:latitude":13.36377,
+    "gn:longitude":-10.63151,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Ganfan",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562855 (Bafoulabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628784: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628784"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042183,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Ganfan",
     "wof:parent_id":1108562855,
     "wof:placetype":"locality",

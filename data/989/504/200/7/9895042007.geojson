@@ -9,6 +9,19 @@
     "geom:bbox":"-4.2048,14.5311,-4.2048,14.5311",
     "geom:latitude":14.5311,
     "geom:longitude":-4.2048,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701484",
+    "gn:asciiname":"Bigna",
+    "gn:country_code":"ML",
+    "gn:dem":266,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534560,
+    "gn:latitude":14.5311,
+    "gn:longitude":-4.2048,
+    "gn:modification_date":"2023-05-27",
+    "gn:name":"Bigna",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421180081 (Mopti), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534560: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534560"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042007,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bigna",
     "wof:parent_id":421180081,
     "wof:placetype":"locality",

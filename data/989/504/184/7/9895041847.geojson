@@ -9,6 +9,19 @@
     "geom:bbox":"-5.87839,13.92557,-5.87839,13.92557",
     "geom:latitude":13.92557,
     "geom:longitude":-5.87839,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"Kondjela",
+    "gn:country_code":"ML",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225227,
+    "gn:latitude":13.92557,
+    "gn:longitude":-5.87839,
+    "gn:modification_date":"2021-03-26",
+    "gn:name":"Kondjela",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225227: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225227"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041847,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Kondjela",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

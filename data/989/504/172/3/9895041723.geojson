@@ -9,6 +9,19 @@
     "geom:bbox":"-7.75644,13.17686,-7.75644,13.17686",
     "geom:latitude":13.17686,
     "geom:longitude":-7.75644,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"8261491",
+    "gn:asciiname":"Markabougou",
+    "gn:country_code":"ML",
+    "gn:dem":352,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12216995,
+    "gn:latitude":13.17686,
+    "gn:longitude":-7.75644,
+    "gn:modification_date":"2021-02-21",
+    "gn:name":"Markabougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562849 (Kolokani), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12216995: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12216995"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041723,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Markabougou",
     "wof:parent_id":1108562849,
     "wof:placetype":"locality",

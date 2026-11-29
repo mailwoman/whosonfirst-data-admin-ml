@@ -9,6 +9,19 @@
     "geom:bbox":"-5.96947,14.20376,-5.96947,14.20376",
     "geom:latitude":14.20376,
     "geom:longitude":-5.96947,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"Kolodougou-Coura",
+    "gn:country_code":"ML",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12225058,
+    "gn:latitude":14.20376,
+    "gn:longitude":-5.96947,
+    "gn:modification_date":"2021-03-22",
+    "gn:name":"Kolodougou-Coura",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12225058: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12225058"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041823,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Kolodougou-Coura",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"2.51897,15.74621,2.51897,15.74621",
     "geom:latitude":15.74621,
     "geom:longitude":2.51897,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Ingouyas",
+    "gn:country_code":"ML",
+    "gn:dem":273,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2456336,
+    "gn:latitude":15.74621,
+    "gn:longitude":2.51897,
+    "gn:modification_date":"2021-04-24",
+    "gn:name":"Ingouyas",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562875 (Menaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2456336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2456336"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895041523,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Ingouyas",
     "wof:parent_id":1108562875,
     "wof:placetype":"locality",

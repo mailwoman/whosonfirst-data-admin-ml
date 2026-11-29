@@ -9,6 +9,19 @@
     "geom:bbox":"1.93441,15.52511,1.93441,15.52511",
     "geom:latitude":15.52511,
     "geom:longitude":1.93441,
+    "gn:admin1_code":"12070577",
+    "gn:admin2_code":"8631539",
+    "gn:asciiname":"In Araban",
+    "gn:country_code":"ML",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12149070,
+    "gn:latitude":15.52511,
+    "gn:longitude":1.93441,
+    "gn:modification_date":"2020-04-05",
+    "gn:name":"In Araban",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562875 (Menaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12149070: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12149070"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041538,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"In Araban",
     "wof:parent_id":1108562875,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.9724,14.8501,-5.9724,14.8501",
     "geom:latitude":14.8501,
     "geom:longitude":-5.9724,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"Yankassadioukana",
+    "gn:country_code":"ML",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12624861,
+    "gn:latitude":14.8501,
+    "gn:longitude":-5.9724,
+    "gn:modification_date":"2023-10-22",
+    "gn:name":"Yankassadioukana",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12624861: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12624861"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042025,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Yankassadioukana",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.51399,12.91877,-5.51399,12.91877",
     "geom:latitude":12.91877,
     "geom:longitude":-5.51399,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701496",
+    "gn:asciiname":"Markala",
+    "gn:country_code":"ML",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656568,
+    "gn:latitude":12.91877,
+    "gn:longitude":-5.51399,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Markala",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562835 (Bla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656568: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656568"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042353,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Markala",
     "wof:parent_id":1108562835,
     "wof:placetype":"locality",

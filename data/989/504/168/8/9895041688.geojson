@@ -9,6 +9,19 @@
     "geom:bbox":"-6.42818,13.28788,-6.42818,13.28788",
     "geom:latitude":13.28788,
     "geom:longitude":-6.42818,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"Soroba-Were",
+    "gn:country_code":"ML",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12213994,
+    "gn:latitude":13.28788,
+    "gn:longitude":-6.42818,
+    "gn:modification_date":"2021-02-09",
+    "gn:name":"Soroba-Were",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12213994: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12213994"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041688,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Soroba-Were",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-11.43157,13.52912,-11.43157,13.52912",
     "geom:latitude":13.52912,
     "geom:longitude":-11.43157,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8299787",
+    "gn:asciiname":"Bountoun",
+    "gn:country_code":"ML",
+    "gn:dem":227,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315147,
+    "gn:latitude":13.52912,
+    "gn:longitude":-11.43157,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Bountoun",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171903 (Kenieba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315147: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315147"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042074,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bountoun",
     "wof:parent_id":421171903,
     "wof:placetype":"locality",

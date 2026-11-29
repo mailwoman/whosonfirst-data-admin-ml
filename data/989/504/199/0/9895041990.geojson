@@ -9,6 +9,19 @@
     "geom:bbox":"-2.9341,15.10206,-2.9341,15.10206",
     "geom:latitude":15.10206,
     "geom:longitude":-2.9341,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7670549",
+    "gn:asciiname":"Bonta",
+    "gn:country_code":"ML",
+    "gn:dem":328,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12501056,
+    "gn:latitude":15.10206,
+    "gn:longitude":-2.9341,
+    "gn:modification_date":"2022-12-09",
+    "gn:name":"Bonta",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421199983 (Douentza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12501056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12501056"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041990,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bonta",
     "wof:parent_id":421199983,
     "wof:placetype":"locality",

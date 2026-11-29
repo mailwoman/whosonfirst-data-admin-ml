@@ -9,6 +9,19 @@
     "geom:bbox":"-10.86799,13.55302,-10.86799,13.55302",
     "geom:latitude":13.55302,
     "geom:longitude":-10.86799,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8334585",
+    "gn:asciiname":"Drame Goungoto",
+    "gn:country_code":"ML",
+    "gn:dem":128,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628808,
+    "gn:latitude":13.55302,
+    "gn:longitude":-10.86799,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Dram\u00e9 Goungoto",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562855 (Bafoulabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628808: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628808"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042207,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Dram\u00e9 Goungoto",
     "wof:parent_id":1108562855,
     "wof:placetype":"locality",

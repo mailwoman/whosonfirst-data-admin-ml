@@ -9,6 +9,19 @@
     "geom:bbox":"-1.9339,14.8376,-1.9339,14.8376",
     "geom:latitude":14.8376,
     "geom:longitude":-1.9339,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7670549",
+    "gn:asciiname":"Mondoro Foulbe",
+    "gn:country_code":"ML",
+    "gn:dem":261,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541233,
+    "gn:latitude":14.8376,
+    "gn:longitude":-1.9339,
+    "gn:modification_date":"2023-06-18",
+    "gn:name":"Mondoro Foulbe",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421199983 (Douentza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541233: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541233"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042010,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Mondoro Foulbe",
     "wof:parent_id":421199983,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.73694,12.91796,-6.73694,12.91796",
     "geom:latitude":12.91796,
     "geom:longitude":-6.73694,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701201",
+    "gn:asciiname":"Dioni Sidi",
+    "gn:country_code":"ML",
+    "gn:dem":325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13630307,
+    "gn:latitude":12.91796,
+    "gn:longitude":-6.73694,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Dioni Sidi",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562837 (Baroueli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13630307: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13630307"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042277,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Dioni Sidi",
     "wof:parent_id":1108562837,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.04559,13.63271,-6.04559,13.63271",
     "geom:latitude":13.63271,
     "geom:longitude":-6.04559,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"M'Pebougou-Sokala",
+    "gn:country_code":"ML",
+    "gn:dem":284,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217726,
+    "gn:latitude":13.63271,
+    "gn:longitude":-6.04559,
+    "gn:modification_date":"2021-03-10",
+    "gn:name":"M'Pebougou-Sokala",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217726: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217726"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041772,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"M'Pebougou-Sokala",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

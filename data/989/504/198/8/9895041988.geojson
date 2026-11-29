@@ -9,6 +9,19 @@
     "geom:bbox":"-6.00937,14.47135,-6.00937,14.47135",
     "geom:latitude":14.47135,
     "geom:longitude":-6.00937,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"Pando Camp",
+    "gn:country_code":"ML",
+    "gn:dem":275,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12501049,
+    "gn:latitude":14.47135,
+    "gn:longitude":-6.00937,
+    "gn:modification_date":"2022-12-09",
+    "gn:name":"Pando Camp",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12501049: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12501049"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041988,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Pando Camp",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

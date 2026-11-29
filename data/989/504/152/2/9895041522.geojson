@@ -9,6 +9,18 @@
     "geom:bbox":"2.48226,15.77111,2.48226,15.77111",
     "geom:latitude":15.77111,
     "geom:longitude":2.48226,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Intarok",
+    "gn:country_code":"ML",
+    "gn:dem":271,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2456178,
+    "gn:latitude":15.77111,
+    "gn:longitude":2.48226,
+    "gn:modification_date":"2021-04-24",
+    "gn:name":"Intarok",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562875 (Menaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2456178: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2456178"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895041522,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Intarok",
     "wof:parent_id":1108562875,
     "wof:placetype":"locality",

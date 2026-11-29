@@ -9,6 +9,19 @@
     "geom:bbox":"-11.89905,13.49614,-11.89905,13.49614",
     "geom:latitude":13.49614,
     "geom:longitude":-11.89905,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8299787",
+    "gn:asciiname":"Saboussire",
+    "gn:country_code":"ML",
+    "gn:dem":76,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13458297,
+    "gn:latitude":13.49614,
+    "gn:longitude":-11.89905,
+    "gn:modification_date":"2025-07-19",
+    "gn:name":"Saboussir\u00e9",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171903 (Kenieba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13458297: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13458297"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042156,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Saboussir\u00e9",
     "wof:parent_id":421171903,
     "wof:placetype":"locality",

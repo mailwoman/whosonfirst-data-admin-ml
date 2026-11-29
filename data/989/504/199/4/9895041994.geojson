@@ -9,6 +9,19 @@
     "geom:bbox":"0.96778,19.06833,0.96778,19.06833",
     "geom:latitude":19.06833,
     "geom:longitude":0.96778,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"8631542",
+    "gn:asciiname":"Tahtist",
+    "gn:country_code":"ML",
+    "gn:dem":469,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511127,
+    "gn:latitude":19.06833,
+    "gn:longitude":0.96778,
+    "gn:modification_date":"2023-02-09",
+    "gn:name":"Tahtist",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562887 (Tessalit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511127: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511127"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041994,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tahtist",
     "wof:parent_id":1108562887,
     "wof:placetype":"locality",
