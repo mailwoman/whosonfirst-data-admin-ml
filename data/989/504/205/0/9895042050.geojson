@@ -9,6 +9,19 @@
     "geom:bbox":"-11.28736,13.14655,-11.28736,13.14655",
     "geom:latitude":13.14655,
     "geom:longitude":-11.28736,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8299787",
+    "gn:asciiname":"Beteya",
+    "gn:country_code":"ML",
+    "gn:dem":142,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315122,
+    "gn:latitude":13.14655,
+    "gn:longitude":-11.28736,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"B\u00e9t\u00e9ya",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171903 (Kenieba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315122: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315122"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042050,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"B\u00e9t\u00e9ya",
     "wof:parent_id":421171903,
     "wof:placetype":"locality",

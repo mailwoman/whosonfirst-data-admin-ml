@@ -9,6 +9,18 @@
     "geom:bbox":"1.01186,20.20126,1.01186,20.20126",
     "geom:latitude":20.20126,
     "geom:longitude":1.01186,
+    "gn:admin1_code":"10",
+    "gn:asciiname":"Tessalit",
+    "gn:country_code":"ML",
+    "gn:dem":517,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":2449893,
+    "gn:latitude":20.20126,
+    "gn:longitude":1.01186,
+    "gn:modification_date":"2025-05-08",
+    "gn:name":"Tessalit",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562887 (Tessalit), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2449893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2449893"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895041518,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tessalit",
     "wof:parent_id":1108562887,
     "wof:placetype":"locality",

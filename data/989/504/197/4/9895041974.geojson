@@ -9,6 +9,19 @@
     "geom:bbox":"0.26371,15.18353,0.26371,15.18353",
     "geom:latitude":15.18353,
     "geom:longitude":0.26371,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"8631538",
+    "gn:asciiname":"Iminhadj",
+    "gn:country_code":"ML",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495022,
+    "gn:latitude":15.18353,
+    "gn:longitude":0.26371,
+    "gn:modification_date":"2022-10-02",
+    "gn:name":"Iminhadj",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890418903 (Ansongo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495022: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495022"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041974,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Iminhadj",
     "wof:parent_id":890418903,
     "wof:placetype":"locality",

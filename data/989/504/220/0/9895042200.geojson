@@ -9,6 +9,19 @@
     "geom:bbox":"-10.97974,13.0466,-10.97974,13.0466",
     "geom:latitude":13.0466,
     "geom:longitude":-10.97974,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8299787",
+    "gn:asciiname":"Lafiabougou",
+    "gn:country_code":"ML",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628801,
+    "gn:latitude":13.0466,
+    "gn:longitude":-10.97974,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Lafiabougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171903 (Kenieba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628801"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042200,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Lafiabougou",
     "wof:parent_id":421171903,
     "wof:placetype":"locality",

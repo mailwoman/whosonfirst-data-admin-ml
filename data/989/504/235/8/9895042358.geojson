@@ -9,6 +9,19 @@
     "geom:bbox":"-5.67789,12.99723,-5.67789,12.99723",
     "geom:latitude":12.99723,
     "geom:longitude":-5.67789,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701496",
+    "gn:asciiname":"Baari",
+    "gn:country_code":"ML",
+    "gn:dem":286,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656573,
+    "gn:latitude":12.99723,
+    "gn:longitude":-5.67789,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Baari",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562835 (Bla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656573: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656573"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042358,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Baari",
     "wof:parent_id":1108562835,
     "wof:placetype":"locality",

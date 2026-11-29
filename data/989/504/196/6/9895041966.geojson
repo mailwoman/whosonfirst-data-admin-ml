@@ -9,6 +9,19 @@
     "geom:bbox":"-4.54491,14.11932,-4.54491,14.11932",
     "geom:latitude":14.11932,
     "geom:longitude":-4.54491,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299590",
+    "gn:asciiname":"Tounga",
+    "gn:country_code":"ML",
+    "gn:dem":250,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12491979,
+    "gn:latitude":14.11932,
+    "gn:longitude":-4.54491,
+    "gn:modification_date":"2022-06-25",
+    "gn:name":"Tounga",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421187097 (Djenne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12491979: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12491979"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041966,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tounga",
     "wof:parent_id":421187097,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.4518,12.82657,-5.4518,12.82657",
     "geom:latitude":12.82657,
     "geom:longitude":-5.4518,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701496",
+    "gn:asciiname":"Zaer",
+    "gn:country_code":"ML",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656873,
+    "gn:latitude":12.82657,
+    "gn:longitude":-5.4518,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Zaer",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562835 (Bla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656873: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656873"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042366,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Zaer",
     "wof:parent_id":1108562835,
     "wof:placetype":"locality",

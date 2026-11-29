@@ -9,6 +9,19 @@
     "geom:bbox":"-3.18852,13.79304,-3.18852,13.79304",
     "geom:latitude":13.79304,
     "geom:longitude":-3.18852,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701494",
+    "gn:asciiname":"Waissagou",
+    "gn:country_code":"ML",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12204965,
+    "gn:latitude":13.79304,
+    "gn:longitude":-3.18852,
+    "gn:modification_date":"2020-12-18",
+    "gn:name":"Waissagou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421184495 (Koro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12204965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12204965"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041629,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Waissagou",
     "wof:parent_id":421184495,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-1.87,14.99,-1.87,14.99",
     "geom:latitude":14.99,
     "geom:longitude":-1.87,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7670549",
+    "gn:asciiname":"Petten Dotti",
+    "gn:country_code":"ML",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541234,
+    "gn:latitude":14.99,
+    "gn:longitude":-1.87,
+    "gn:modification_date":"2023-06-18",
+    "gn:name":"Petten Dotti",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421199983 (Douentza), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541234: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541234"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042011,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Petten Dotti",
     "wof:parent_id":421199983,
     "wof:placetype":"locality",

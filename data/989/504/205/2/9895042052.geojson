@@ -9,6 +9,19 @@
     "geom:bbox":"-11.66605,13.93386,-11.66605,13.93386",
     "geom:latitude":13.93386,
     "geom:longitude":-11.66605,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"7701481",
+    "gn:asciiname":"CiteSEMOS",
+    "gn:country_code":"ML",
+    "gn:dem":160,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315124,
+    "gn:latitude":13.93386,
+    "gn:longitude":-11.66605,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Cit\u00e9 SEMOS",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421171549 (Kayes), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315124: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315124"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042052,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Cit\u00e9 SEMOS",
     "wof:parent_id":421171549,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.87946,12.74424,-6.87946,12.74424",
     "geom:latitude":12.74424,
     "geom:longitude":-6.87946,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7701200",
+    "gn:asciiname":"Bencorobougou",
+    "gn:country_code":"ML",
+    "gn:dem":319,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12216659,
+    "gn:latitude":12.74424,
+    "gn:longitude":-6.87946,
+    "gn:modification_date":"2021-02-13",
+    "gn:name":"Bencorobougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562833 (Dioila), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12216659: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12216659"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041701,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bencorobougou",
     "wof:parent_id":1108562833,
     "wof:placetype":"locality",

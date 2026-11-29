@@ -9,6 +9,19 @@
     "geom:bbox":"-6.09024,13.87303,-6.09024,13.87303",
     "geom:latitude":13.87303,
     "geom:longitude":-6.09024,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"Komola-Zanfina",
+    "gn:country_code":"ML",
+    "gn:dem":285,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217599,
+    "gn:latitude":13.87303,
+    "gn:longitude":-6.09024,
+    "gn:modification_date":"2021-03-07",
+    "gn:name":"Komola-Zanfina",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217599: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217599"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041758,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Komola-Zanfina",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

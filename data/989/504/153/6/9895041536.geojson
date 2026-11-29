@@ -9,6 +9,19 @@
     "geom:bbox":"-3.68069,14.13586,-3.68069,14.13586",
     "geom:latitude":14.13586,
     "geom:longitude":-3.68069,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701493",
+    "gn:asciiname":"Dogo-Guillado",
+    "gn:country_code":"ML",
+    "gn:dem":325,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12060676,
+    "gn:latitude":14.13586,
+    "gn:longitude":-3.68069,
+    "gn:modification_date":"2021-04-21",
+    "gn:name":"Dogo-Guillado",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562845 (Bankass), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12060676: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12060676"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041536,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Dogo-Guillado",
     "wof:parent_id":1108562845,
     "wof:placetype":"locality",

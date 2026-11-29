@@ -9,6 +9,19 @@
     "geom:bbox":"0.32327,17.84721,0.32327,17.84721",
     "geom:latitude":17.84721,
     "geom:longitude":0.32327,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"8631537",
+    "gn:asciiname":"Tabankort",
+    "gn:country_code":"ML",
+    "gn:dem":403,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13631679,
+    "gn:latitude":17.84721,
+    "gn:longitude":0.32327,
+    "gn:modification_date":"2026-05-04",
+    "gn:name":"Tabankort",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562879 (Bourem), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13631679: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13631679"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042285,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tabankort",
     "wof:parent_id":1108562879,
     "wof:placetype":"locality",

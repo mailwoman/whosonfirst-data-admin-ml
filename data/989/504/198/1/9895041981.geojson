@@ -9,6 +9,19 @@
     "geom:bbox":"1.96134,15.85777,1.96134,15.85777",
     "geom:latitude":15.85777,
     "geom:longitude":1.96134,
+    "gn:admin1_code":"12070577",
+    "gn:admin2_code":"8631539",
+    "gn:asciiname":"Taghatert",
+    "gn:country_code":"ML",
+    "gn:dem":383,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12495698,
+    "gn:latitude":15.85777,
+    "gn:longitude":1.96134,
+    "gn:modification_date":"2022-11-06",
+    "gn:name":"Taghatert",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562875 (Menaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12495698: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12495698"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041981,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Taghatert",
     "wof:parent_id":1108562875,
     "wof:placetype":"locality",

@@ -9,6 +9,18 @@
     "geom:bbox":"-7.2202,13.986,-7.2202,13.986",
     "geom:latitude":13.986,
     "geom:longitude":-7.2202,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"Massabougou",
+    "gn:country_code":"ML",
+    "gn:dem":303,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":2453643,
+    "gn:latitude":13.986,
+    "gn:longitude":-7.2202,
+    "gn:modification_date":"2021-03-13",
+    "gn:name":"Massabougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562851 (Banamba), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2453643: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2453643"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895041520,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Massabougou",
     "wof:parent_id":1108562851,
     "wof:placetype":"locality",

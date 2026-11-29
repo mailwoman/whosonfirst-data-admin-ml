@@ -9,6 +9,19 @@
     "geom:bbox":"-4.10611,14.16574,-4.10611,14.16574",
     "geom:latitude":14.16574,
     "geom:longitude":-4.10611,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"8299590",
+    "gn:asciiname":"Djongue-Ouro",
+    "gn:country_code":"ML",
+    "gn:dem":274,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12157130,
+    "gn:latitude":14.16574,
+    "gn:longitude":-4.10611,
+    "gn:modification_date":"2020-05-10",
+    "gn:name":"Djongue-Ouro",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421187097 (Djenne), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12157130: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12157130"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041540,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Djongue-Ouro",
     "wof:parent_id":421187097,
     "wof:placetype":"locality",

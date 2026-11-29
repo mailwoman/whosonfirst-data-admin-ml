@@ -9,6 +9,19 @@
     "geom:bbox":"-11.24023,13.60592,-11.24023,13.60592",
     "geom:latitude":13.60592,
     "geom:longitude":-11.24023,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8334585",
+    "gn:asciiname":"Boribantan",
+    "gn:country_code":"ML",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13315164,
+    "gn:latitude":13.60592,
+    "gn:longitude":-11.24023,
+    "gn:modification_date":"2025-05-16",
+    "gn:name":"Boribantan",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562855 (Bafoulabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13315164: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13315164"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042089,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Boribantan",
     "wof:parent_id":1108562855,
     "wof:placetype":"locality",

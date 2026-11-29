@@ -9,6 +9,19 @@
     "geom:bbox":"-10.53819,13.26705,-10.53819,13.26705",
     "geom:latitude":13.26705,
     "geom:longitude":-10.53819,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8334585",
+    "gn:asciiname":"Barlakourou",
+    "gn:country_code":"ML",
+    "gn:dem":184,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628857,
+    "gn:latitude":13.26705,
+    "gn:longitude":-10.53819,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Barlakourou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562855 (Bafoulabe), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628857: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628857"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042253,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Barlakourou",
     "wof:parent_id":1108562855,
     "wof:placetype":"locality",

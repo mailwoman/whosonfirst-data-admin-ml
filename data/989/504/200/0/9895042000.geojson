@@ -9,6 +9,19 @@
     "geom:bbox":"-0.43634,16.21067,-0.43634,16.21067",
     "geom:latitude":16.21067,
     "geom:longitude":-0.43634,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7670553",
+    "gn:asciiname":"Amasrakad",
+    "gn:country_code":"ML",
+    "gn:dem":304,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12514689,
+    "gn:latitude":16.21067,
+    "gn:longitude":-0.43634,
+    "gn:modification_date":"2023-03-04",
+    "gn:name":"Amasrakad",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890418899 (Gao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12514689: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12514689"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042000,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Amasrakad",
     "wof:parent_id":890418899,
     "wof:placetype":"locality",

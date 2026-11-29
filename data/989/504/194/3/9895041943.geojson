@@ -9,6 +9,19 @@
     "geom:bbox":"-0.68075,15.52829,-0.68075,15.52829",
     "geom:latitude":15.52829,
     "geom:longitude":-0.68075,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"7670553",
+    "gn:asciiname":"Egafnarodj",
+    "gn:country_code":"ML",
+    "gn:dem":302,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12238080,
+    "gn:latitude":15.52829,
+    "gn:longitude":-0.68075,
+    "gn:modification_date":"2021-05-28",
+    "gn:name":"Egafnarodj",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 890418899 (Gao), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12238080: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12238080"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041943,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Egafnarodj",
     "wof:parent_id":890418899,
     "wof:placetype":"locality",

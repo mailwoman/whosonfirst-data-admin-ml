@@ -9,6 +9,19 @@
     "geom:bbox":"-6.51581,13.43148,-6.51581,13.43148",
     "geom:latitude":13.43148,
     "geom:longitude":-6.51581,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"Dongo-Were",
+    "gn:country_code":"ML",
+    "gn:dem":291,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217428,
+    "gn:latitude":13.43148,
+    "gn:longitude":-6.51581,
+    "gn:modification_date":"2021-03-03",
+    "gn:name":"Dongo-Were",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217428: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217428"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041748,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Dongo-Were",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.89958,15.42005,-5.89958,15.42005",
     "geom:latitude":15.42005,
     "geom:longitude":-5.89958,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"8631514",
+    "gn:asciiname":"HassiJeavra",
+    "gn:country_code":"ML",
+    "gn:dem":298,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355789,
+    "gn:latitude":15.42005,
+    "gn:longitude":-5.89958,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Hassi Jeavra",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562867 (Niono), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355789: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355789"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042140,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Hassi Jeavra",
     "wof:parent_id":1108562867,
     "wof:placetype":"locality",

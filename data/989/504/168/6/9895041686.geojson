@@ -9,6 +9,19 @@
     "geom:bbox":"-6.73685,13.29955,-6.73685,13.29955",
     "geom:latitude":13.29955,
     "geom:longitude":-6.73685,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701201",
+    "gn:asciiname":"N'Golobala-Were",
+    "gn:country_code":"ML",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12213970,
+    "gn:latitude":13.29955,
+    "gn:longitude":-6.73685,
+    "gn:modification_date":"2021-02-08",
+    "gn:name":"N'Golobala-Were",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562837 (Baroueli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12213970: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12213970"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041686,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"N'Golobala-Were",
     "wof:parent_id":1108562837,
     "wof:placetype":"locality",

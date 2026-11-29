@@ -9,6 +9,19 @@
     "geom:bbox":"-7.32233,15.48743,-7.32233,15.48743",
     "geom:latitude":15.48743,
     "geom:longitude":-7.32233,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"8261493",
+    "gn:asciiname":"EhelAbdeljebar",
+    "gn:country_code":"ML",
+    "gn:dem":279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355341,
+    "gn:latitude":15.48743,
+    "gn:longitude":-7.32233,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Ehel Abdeljebar",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562865 (Nara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355341: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355341"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042131,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Ehel Abdeljebar",
     "wof:parent_id":1108562865,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-6.01465,13.69234,-6.01465,13.69234",
     "geom:latitude":13.69234,
     "geom:longitude":-6.01465,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"Tien-Marka",
+    "gn:country_code":"ML",
+    "gn:dem":288,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12217724,
+    "gn:latitude":13.69234,
+    "gn:longitude":-6.01465,
+    "gn:modification_date":"2021-03-10",
+    "gn:name":"Tien-Marka",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12217724: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12217724"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041770,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Tien-Marka",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-5.52677,13.33341,-5.52677,13.33341",
     "geom:latitude":13.33341,
     "geom:longitude":-5.52677,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701202",
+    "gn:asciiname":"Madou-Were",
+    "gn:country_code":"ML",
+    "gn:dem":281,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12212438,
+    "gn:latitude":13.33341,
+    "gn:longitude":-5.52677,
+    "gn:modification_date":"2021-01-22",
+    "gn:name":"Madou-Were",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421175221 (Segou), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12212438: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12212438"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041651,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Madou-Were",
     "wof:parent_id":421175221,
     "wof:placetype":"locality",

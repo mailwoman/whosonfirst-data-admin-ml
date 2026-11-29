@@ -9,6 +9,19 @@
     "geom:bbox":"-5.92369,12.76908,-5.92369,12.76908",
     "geom:latitude":12.76908,
     "geom:longitude":-5.92369,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701496",
+    "gn:asciiname":"Moussabougou",
+    "gn:country_code":"ML",
+    "gn:dem":312,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13656212,
+    "gn:latitude":12.76908,
+    "gn:longitude":-5.92369,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Moussabougou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562835 (Bla), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13656212: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13656212"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042349,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Moussabougou",
     "wof:parent_id":1108562835,
     "wof:placetype":"locality",

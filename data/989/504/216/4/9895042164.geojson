@@ -9,6 +9,19 @@
     "geom:bbox":"-9.89224,15.39539,-9.89224,15.39539",
     "geom:latitude":15.39539,
     "geom:longitude":-9.89224,
+    "gn:admin1_code":"03",
+    "gn:admin2_code":"8261494",
+    "gn:asciiname":"Ketwel",
+    "gn:country_code":"ML",
+    "gn:dem":209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13524848,
+    "gn:latitude":15.39539,
+    "gn:longitude":-9.89224,
+    "gn:modification_date":"2025-09-12",
+    "gn:name":"Ketwel",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562869 (Nioro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13524848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13524848"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042164,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Ketwel",
     "wof:parent_id":1108562869,
     "wof:placetype":"locality",

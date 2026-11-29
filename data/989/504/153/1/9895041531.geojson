@@ -9,6 +9,18 @@
     "geom:bbox":"2.44034,15.7037,2.44034,15.7037",
     "geom:latitude":15.7037,
     "geom:longitude":2.44034,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Infoukaretane",
+    "gn:country_code":"ML",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11876646,
+    "gn:latitude":15.7037,
+    "gn:longitude":2.44034,
+    "gn:modification_date":"2018-06-10",
+    "gn:name":"Infoukaretane",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562875 (Menaka), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11876646: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11876646"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +72,7 @@
         }
     ],
     "wof:id":9895041531,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Infoukaretane",
     "wof:parent_id":1108562875,
     "wof:placetype":"locality",

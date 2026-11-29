@@ -9,6 +9,19 @@
     "geom:bbox":"-6.75276,12.9907,-6.75276,12.9907",
     "geom:latitude":12.9907,
     "geom:longitude":-6.75276,
+    "gn:admin1_code":"05",
+    "gn:admin2_code":"7701201",
+    "gn:asciiname":"Bomoti Un",
+    "gn:country_code":"ML",
+    "gn:dem":289,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13628185,
+    "gn:latitude":12.9907,
+    "gn:longitude":-6.75276,
+    "gn:modification_date":"2026-04-19",
+    "gn:name":"Bomoti Un",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562837 (Baroueli), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13628185: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13628185"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042173,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Bomoti Un",
     "wof:parent_id":1108562837,
     "wof:placetype":"locality",

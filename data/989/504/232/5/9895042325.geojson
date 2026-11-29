@@ -9,6 +9,19 @@
     "geom:bbox":"-8.19337,13.1709,-8.19337,13.1709",
     "geom:latitude":13.1709,
     "geom:longitude":-8.19337,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"7701199",
+    "gn:asciiname":"Siratounouma",
+    "gn:country_code":"ML",
+    "gn:dem":389,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13653706,
+    "gn:latitude":13.1709,
+    "gn:longitude":-8.19337,
+    "gn:modification_date":"2026-06-20",
+    "gn:name":"Siratounouma",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421177883 (Kati), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13653706: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13653706"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895042325,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Siratounouma",
     "wof:parent_id":421177883,
     "wof:placetype":"locality",

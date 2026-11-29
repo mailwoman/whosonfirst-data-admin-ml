@@ -9,7 +9,19 @@
     "geom:bbox":"-5.76667,10.55,-5.76667,10.55",
     "geom:latitude":10.55,
     "geom:longitude":-5.76667,
+    "gn:admin1_code":"06",
+    "gn:asciiname":"Kadiolo",
+    "gn:country_code":"ML",
+    "gn:dem":345,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLA2",
+    "gn:geonameid":2455974,
+    "gn:latitude":10.55,
+    "gn:longitude":-5.76667,
+    "gn:modification_date":"2024-01-18",
+    "gn:name":"Kadiolo",
     "gn:population":38149,
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562817 (Kadiolo), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 2455974: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/2455974"
         }
     ],
     "mz:is_current":1,
@@ -56,7 +73,7 @@
         }
     ],
     "wof:id":9895041521,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Kadiolo",
     "wof:parent_id":1108562817,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-2.88831,14.31616,-2.88831,14.31616",
     "geom:latitude":14.31616,
     "geom:longitude":-2.88831,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"7701494",
+    "gn:asciiname":"Domadognou",
+    "gn:country_code":"ML",
+    "gn:dem":267,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12511257,
+    "gn:latitude":14.31616,
+    "gn:longitude":-2.88831,
+    "gn:modification_date":"2023-02-12",
+    "gn:name":"Domadognou",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 421184495 (Koro), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12511257: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12511257"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041997,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Domadognou",
     "wof:parent_id":421184495,
     "wof:placetype":"locality",

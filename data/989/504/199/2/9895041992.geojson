@@ -9,6 +9,19 @@
     "geom:bbox":"-7.5444,15.3323,-7.5444,15.3323",
     "geom:latitude":15.3323,
     "geom:longitude":-7.5444,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"8261493",
+    "gn:asciiname":"Hamdalaye",
+    "gn:country_code":"ML",
+    "gn:dem":279,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12510774,
+    "gn:latitude":15.3323,
+    "gn:longitude":-7.5444,
+    "gn:modification_date":"2023-01-28",
+    "gn:name":"Hamdalaye",
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF county 1108562865 (Nara), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12510774: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12510774"
         }
     ],
     "mz:is_current":1,
@@ -55,7 +73,7 @@
         }
     ],
     "wof:id":9895041992,
-    "wof:lastmodified":1795735017,
+    "wof:lastmodified":1795932886,
     "wof:name":"Hamdalaye",
     "wof:parent_id":1108562865,
     "wof:placetype":"locality",

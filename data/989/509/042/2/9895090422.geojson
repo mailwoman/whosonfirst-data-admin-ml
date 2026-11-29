@@ -9,6 +9,19 @@
     "geom:bbox":"-6.96509,15.49785,-6.96509,15.49785",
     "geom:latitude":15.49785,
     "geom:longitude":-6.96509,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"9212623",
+    "gn:asciiname":"Essaida",
+    "gn:country_code":"ML",
+    "gn:dem":257,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13355553,
+    "gn:latitude":15.49785,
+    "gn:longitude":-6.96509,
+    "gn:modification_date":"2025-06-13",
+    "gn:name":"Essaida",
+    "gn:timezone":"Africa/Nouakchott",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85674525 (Bamako), the record that holds the GeoNames id of the division GeoNames files this place under. No boundary of the repository contains the point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13355553: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13355553"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895090422,
-    "wof:lastmodified":1795746168,
+    "wof:lastmodified":1795932886,
     "wof:name":"Essaida",
     "wof:parent_id":85674525,
     "wof:placetype":"locality",
