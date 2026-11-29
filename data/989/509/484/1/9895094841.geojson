@@ -9,7 +9,19 @@
     "geom:bbox":"-3.98524,22.66651,-3.98524,22.66651",
     "geom:latitude":22.66651,
     "geom:longitude":-3.98524,
+    "gn:admin1_code":"12070575",
+    "gn:asciiname":"Taoudenit Region",
+    "gn:country_code":"ML",
+    "gn:dem":136,
+    "gn:feature_class":"A",
+    "gn:feature_code":"ADM1",
+    "gn:geonameid":12070575,
+    "gn:latitude":22.66651,
+    "gn:longitude":-3.98524,
+    "gn:modification_date":"2026-04-16",
+    "gn:name":"Taoud\u00e9nit Region",
     "gn:population":20000,
+    "gn:timezone":"Africa/Bamako",
     "iso:country":"ML",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"GeoNames division 12070575 (Taoud\u00e9nit Region): a level 1 division.",
             "property":"wof:hierarchy",
+            "url":"https://www.geonames.org/12070575"
+        },
+        {
+            "citation":"GeoNames row 12070575: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
             "url":"https://www.geonames.org/12070575"
         }
     ],
@@ -59,7 +76,7 @@
         }
     ],
     "wof:id":9895094841,
-    "wof:lastmodified":1795801332,
+    "wof:lastmodified":1795932886,
     "wof:name":"Taoud\u00e9nit",
     "wof:parent_id":85632553,
     "wof:placetype":"region",
